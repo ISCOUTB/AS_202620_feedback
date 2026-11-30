@@ -34,6 +34,40 @@
 - Los enlaces van al resultado de Sonar para el commit indicado. **0 % en Sonar no equivale a cero pruebas** y **—** indica que el resumen no muestra la métrica. El número de incidencias no indica cuántas son graves. Un *Quality Gate* aprobado no certifica la ausencia de hallazgos graves abiertos; tampoco se verificó el inventario de alertas de seguridad pendientes de revisión.
 - Esta tabla no publica ni modifica notas. La [revisión histórica de S16](revisiones/2026-2/resumen-s16.md) conserva sus propios commits.
 
+## Proyecto final S16 · propuesta de calificaciones
+
+**Propuesta por equipo, de 0 a 5 por criterio. No son notas oficiales.** La base es la [revisión de S16](revisiones/2026-2/resumen-s16.md) y las observaciones de sustentación disponibles. Los cambios posteriores de S17 y los resultados actuales de Sonar de la tabla anterior no se trasladan a S16.
+
+| Proyecto | C1 · 25 % | C2 · 20 % | C3 · 20 % | C4 · 15 % | C5 · 20 % | Total provisional / 5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [AudioShare](revisiones/2026-2/AS_202620_AudioShare/semana-16-final.md) | — | 5 | 3 | 3 | 4 | Pendiente |
+| [CampusMarket](revisiones/2026-2/AS_202620_PROYECTO_CAMPUSMARKET/semana-16-final.md) | 3 | 4 | 3 | 4 | 3 | 3,35 |
+| [Clubes UTB](revisiones/2026-2/AS_202620_Clubs_UTB/semana-16-final.md) | — | 4 | 3 | 3 | 3 | Pendiente |
+| [DinamikUTB](revisiones/2026-2/AS_202620_DinamikUTB/semana-16-final.md) | — | 4 | 3 | 3 | 3 | Pendiente |
+| [Drift](revisiones/2026-2/AS_202620_Drift/semana-16-final.md) | 3 | 5 | 4 | 4 | 4 | 3,95 |
+| [ElMapita](revisiones/2026-2/AS_202620_ElMapita/semana-16-final.md) | 3 | 4 | 3 | 3 | 4 | 3,40 |
+| [EnAgenda](revisiones/2026-2/AS_202620_EnAgenda/semana-16-final.md) | — | 3 | 3 | 3 | 3 | Pendiente |
+| [Gimnasio UTB](revisiones/2026-2/AS_202620_GimnasioUTB/semana-16-final.md) | — | 4 | 3 | 4 | 4 | Pendiente |
+| [InvenTrack](revisiones/2026-2/AS_202620_InvenTrack/semana-16-final.md) | — | 5 | 5 | 4 | 3 | Pendiente |
+| [La Placita](revisiones/2026-2/AS_202620_LaPlacita/semana-16-final.md) | 3 | 4 | 4 | 3 | — | Pendiente |
+| [LostVault](revisiones/2026-2/AS_202620_LostVault/semana-16-final.md) | 3 | 4 | 3 | 3 | 3 | 3,20 |
+| [Maps UTB](revisiones/2026-2/AS_202620_mapsutb/semana-16-final.md) | — | 5 | 4 | 3 | 4 | Pendiente |
+| [PideUTB](revisiones/2026-2/AS_202620_PideUtb/semana-16-final.md) | 3 | 5 | 4 | 4 | 4 | 3,95 |
+| [QuantIA](revisiones/2026-2/AS_202620_Sistema-de-calificacion-automatica/semana-16-final.md) | — | 4 | 4 | 3 | 3 | Pendiente |
+| [Recobra](revisiones/2026-2/AS_202620_Recobra/semana-16-final.md) | 3 | 4 | 4 | 3 | 3 | 3,40 |
+| [ROUTB](revisiones/2026-2/AS_202620_ROUTB/semana-16-final.md) | — | 4 | 4 | 3 | 4 | Pendiente |
+| [ShareU](revisiones/2026-2/AS_202620_ShareU/semana-16-final.md) | — | 4 | 4 | 3 | 3 | Pendiente |
+| [TAIA](revisiones/2026-2/AS_202620_TAIA_-Task-Artificial-Intelligence-Assistant/semana-16-final.md) | 3 | 4 | 3 | 3 | 4 | 3,40 |
+| [Tienda Virtual UTB](revisiones/2026-2/AS_202620_TIENDA-VIRTUAL-UTB/semana-16-final.md) | — | 4 | 3 | 4 | 4 | Pendiente |
+| [uniTeam](revisiones/2026-2/AS_202620_uniTeam/semana-16-final.md) | — | 4 | 4 | 3 | 4 | Pendiente |
+| [UTB Tracker](revisiones/2026-2/AS_202620_UTB_TRACKER/semana-16-final.md) | — | 4 | 3 | 3 | 4 | Pendiente |
+| [VeriFacts](revisiones/2026-2/AS_202620_Verifacts/semana-16-final.md) | — | 4 | 3 | 3 | 4 | Pendiente |
+| [XALD](revisiones/2026-2/AS_202620_XALD/semana-16-final.md) | — | 4 | 4 | 3 | 4 | Pendiente |
+
+- **C1:** funcionamiento y respuesta al desafío. **C2:** decisiones y evolución. **C3:** calidad, resiliencia y seguridad. **C4:** coherencia entre arquitectura y código y trazabilidad. **C5:** demostración, sustentación y colaboración. Véase la [rúbrica de S16](fichas/semana-16-final.md).
+- **—** indica evidencia insuficiente para proponer un nivel; no cuenta como cero. En C1, el 3 reconoce evidencia parcial de funcionamiento y no confirma el desafío oficial asignado. C5 queda sujeto a validación docente.
+- El total es la suma ponderada de los cinco criterios y solo se muestra si todos tienen una propuesta numérica. No se incluye un bono de Sonar sin verificar los hallazgos graves abiertos. Esta tabla no cambia calificaciones en SAVIO.
+
 Este es el material con el que se revisan los repositorios de los equipos, entrega por entrega.
 Está a la vista a propósito: si vas a ser evaluado con una lista de comprobaciones, lo justo es que
 puedas leerla antes de entregar. Hay una ficha por entrega calificada, y cada ficha dice **qué se
