@@ -1,5 +1,39 @@
 # Kit de revisión de repositorios · Arquitecturas de Software
 
+## SonarQube Cloud · revisión de los 23 proyectos
+
+**Consulta del 30 de noviembre de 2026, 08:14 (Colombia).** En la rama principal: **18 aprobados y 5 no aprobados**. En el **corte provisional de S17**: **18 aprobados, 4 no aprobados y 1 sin resultado**. Para los 23 proyectos se identificó el mismo commit candidato a las 23:55 del 29/nov y a las 00:00 del 30/nov (Colombia); la hora oficial de entrega aún no está confirmada en SAVIO.
+
+| Proyecto | Rama principal a la hora de consulta | Corte provisional de S17 | Cobertura de código nuevo (consulta) | Incidencias de código nuevo (consulta) |
+| --- | --- | --- | ---: | ---: |
+| Gimnasio UTB | `main` · [No aprobado (E en seguridad)](https://github.com/ISCOUTB/AS_202620_GimnasioUTB/runs/141781266903) · `5035d8ff` | [Aprobado](https://github.com/ISCOUTB/AS_202620_GimnasioUTB/runs/137495617699) · `5a104413` | — | — |
+| QuantIA | `master` · [No aprobado (E en seguridad)](https://github.com/ISCOUTB/AS_202620_Sistema-de-calificacion-automatica/runs/141617871364) · `e7b31581` | [No aprobado (E en seguridad)](https://github.com/ISCOUTB/AS_202620_Sistema-de-calificacion-automatica/runs/141617871364) · `e7b31581` | — | — |
+| ElMapita | `main` · [No aprobado (D en seguridad; D en fiabilidad)](https://github.com/ISCOUTB/AS_202620_ElMapita/runs/137378137090) · `834a79c2` | [No aprobado (D en seguridad; D en fiabilidad)](https://github.com/ISCOUTB/AS_202620_ElMapita/runs/137378137090) · `834a79c2` | — | — |
+| EnAgenda | `master` · [No aprobado (D en seguridad; C en fiabilidad)](https://github.com/ISCOUTB/AS_202620_EnAgenda/runs/141652447662) · `eed54cd2` | [No aprobado (D en seguridad; C en fiabilidad)](https://github.com/ISCOUTB/AS_202620_EnAgenda/runs/141636820700) · `b6f51d16` | — | — |
+| AudioShare | `master` · [No aprobado (C en seguridad)](https://github.com/ISCOUTB/AS_202620_AudioShare/runs/141639388863) · `8024a6d5` | [No aprobado (C en seguridad)](https://github.com/ISCOUTB/AS_202620_AudioShare/runs/141639388863) · `8024a6d5` | — | — |
+| CampusMarket | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_PROYECTO_CAMPUSMARKET/runs/141498330225) · `53a03bb4` | [Aprobado](https://github.com/ISCOUTB/AS_202620_PROYECTO_CAMPUSMARKET/runs/141498330225) · `53a03bb4` | 0,0 % | 25 |
+| Clubes UTB | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_Clubs_UTB/runs/141536893743) · `f7d1b572` | [Aprobado](https://github.com/ISCOUTB/AS_202620_Clubs_UTB/runs/141536893743) · `f7d1b572` | 0,0 % | 44 |
+| DinamikUTB | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_DinamikUTB/runs/141727716626) · `dd814210` | [Sin resultado: análisis omitido](https://github.com/ISCOUTB/AS_202620_DinamikUTB/actions/runs/46355995030) · `cd76a586` | 85,0 % | 22 |
+| Drift | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_Drift/runs/141589350700) · `2ff4dd21` | [Aprobado](https://github.com/ISCOUTB/AS_202620_Drift/runs/141589350700) · `2ff4dd21` | 94,2 % | 2 |
+| InvenTrack | `main` · [Aprobado](https://github.com/ISCOUTB/AS_202620_InvenTrack/runs/141571050566) · `1fdb5e1f` | [Aprobado](https://github.com/ISCOUTB/AS_202620_InvenTrack/runs/141571050566) · `1fdb5e1f` | 92,4 % | 0 |
+| La Placita | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_LaPlacita/runs/137390243983) · `69c2b5b8` | [Aprobado](https://github.com/ISCOUTB/AS_202620_LaPlacita/runs/137390243983) · `69c2b5b8` | 91,1 % | 4 |
+| LostVault | `main` · [Aprobado](https://github.com/ISCOUTB/AS_202620_LostVault/runs/137937129164) · `4b8b463a` | [Aprobado](https://github.com/ISCOUTB/AS_202620_LostVault/runs/137937129164) · `4b8b463a` | 100,0 % | 11 |
+| Maps UTB | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_mapsutb/runs/137960363580) · `26543815` | [Aprobado](https://github.com/ISCOUTB/AS_202620_mapsutb/runs/137960363580) · `26543815` | 83,4 % | 1 |
+| PideUTB | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_PideUtb/runs/140612307883) · `1b68ba1b` | [Aprobado](https://github.com/ISCOUTB/AS_202620_PideUtb/runs/140612307883) · `1b68ba1b` | 0,0 % | 48 |
+| Recobra | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_Recobra/runs/140985194678) · `868d161e` | [Aprobado](https://github.com/ISCOUTB/AS_202620_Recobra/runs/140985194678) · `868d161e` | 0,0 % | 118 |
+| ROUTB | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_ROUTB/runs/137490311821) · `eb38d11f` | [Aprobado](https://github.com/ISCOUTB/AS_202620_ROUTB/runs/137490311821) · `eb38d11f` | 0,0 % | 36 |
+| ShareU | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_ShareU/runs/137512221552) · `b17bf46d` | [Aprobado](https://github.com/ISCOUTB/AS_202620_ShareU/runs/137512221552) · `b17bf46d` | 0,0 % | 0 |
+| TAIA | `main` · [Aprobado](https://github.com/ISCOUTB/AS_202620_TAIA_-Task-Artificial-Intelligence-Assistant/runs/138232210092) · `b221d261` | [Aprobado](https://github.com/ISCOUTB/AS_202620_TAIA_-Task-Artificial-Intelligence-Assistant/runs/138232210092) · `b221d261` | 0,0 % | 54 |
+| Tienda Virtual UTB | `main` · [Aprobado](https://github.com/ISCOUTB/AS_202620_TIENDA-VIRTUAL-UTB/runs/138209134764) · `56e4597a` | [Aprobado](https://github.com/ISCOUTB/AS_202620_TIENDA-VIRTUAL-UTB/runs/138209134764) · `56e4597a` | 0,0 % | 119 |
+| uniTeam | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_uniTeam/runs/137497085020) · `0e2044f8` | [Aprobado](https://github.com/ISCOUTB/AS_202620_uniTeam/runs/137497085020) · `0e2044f8` | 0,0 % | 105 |
+| UTB Tracker | `main` · [Aprobado](https://github.com/ISCOUTB/AS_202620_UTB_TRACKER/runs/141561914944) · `385e0506` | [Aprobado](https://github.com/ISCOUTB/AS_202620_UTB_TRACKER/runs/141561914944) · `385e0506` | 0,0 % | 0 |
+| VeriFacts | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_Verifacts/runs/141461182250) · `dde8d823` | [Aprobado](https://github.com/ISCOUTB/AS_202620_Verifacts/runs/141461182250) · `dde8d823` | 98,1 % | 13 |
+| XALD | `master` · [Aprobado](https://github.com/ISCOUTB/AS_202620_XALD/runs/137491088379) · `166693de` | [Aprobado](https://github.com/ISCOUTB/AS_202620_XALD/runs/137491088379) · `166693de` | 0,0 % | 51 |
+
+- **Prioridad de revisión:** QuantIA y Gimnasio UTB obtuvieron E en seguridad de código nuevo. El commit de QuantIA está en ambos cortes provisionales; el de Gimnasio UTB es posterior a ambos. En DinamikUTB, Sonar aprobó un commit posterior, aunque su [CI seguía fallando en la validación de documentación](https://github.com/ISCOUTB/AS_202620_DinamikUTB/actions/runs/46382782387).
+- Los enlaces van al resultado de Sonar para el commit indicado. **0 % en Sonar no equivale a cero pruebas** y **—** indica que el resumen no muestra la métrica. El número de incidencias no indica cuántas son graves. Un *Quality Gate* aprobado no certifica la ausencia de hallazgos graves abiertos; tampoco se verificó el inventario de alertas de seguridad pendientes de revisión.
+- Esta tabla no publica ni modifica notas. La [revisión histórica de S16](revisiones/2026-2/resumen-s16.md) conserva sus propios commits.
+
 Este es el material con el que se revisan los repositorios de los equipos, entrega por entrega.
 Está a la vista a propósito: si vas a ser evaluado con una lista de comprobaciones, lo justo es que
 puedas leerla antes de entregar. Hay una ficha por entrega calificada, y cada ficha dice **qué se
