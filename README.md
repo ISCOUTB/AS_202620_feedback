@@ -34,39 +34,73 @@
 - Los enlaces van al resultado de Sonar para el commit indicado. **0 % en Sonar no equivale a cero pruebas** y **—** indica que el resumen no muestra la métrica. El número de incidencias no indica cuántas son graves. Un *Quality Gate* aprobado no certifica la ausencia de hallazgos graves abiertos; tampoco se verificó el inventario de alertas de seguridad pendientes de revisión.
 - Esta tabla no publica ni modifica notas. La [revisión histórica de S16](revisiones/2026-2/resumen-s16.md) conserva sus propios commits.
 
+### Sonar · detalle del 3 de diciembre
+
+Consulta de las ramas principales del **3 de diciembre de 2026 (hora de Colombia)**: abiertas y Quality Gate a las **11:35**; corregidas a las **16:04**. Son los recuentos visibles de SonarQube Cloud en esas consultas; no representan todo el historial del semestre ni el corte de S17.
+
+- **Quality Gate:** 5 si aprobó; 0 si no aprobó.
+- **Corrección:** `5 × corregidas ÷ (corregidas + abiertas + bloqueantes abiertas)`. Las bloqueantes se incluyen en el total de abiertas y se suman una vez más para que pesen doble. Si no hay corregidas ni abiertas, la nota es 5.
+- Se cuentan `Fixed` como corregidas y `Open` o `Confirmed` como abiertas. No se incluyen aceptadas ni falsos positivos. [Ejemplo del filtro Fixed en Recobra](https://sonarcloud.io/project/issues?id=ISCOUTB_AS_202620_Recobra&branch=master&s=IMPACT_RANK&issueStatuses=FIXED).
+
+| Proyecto | Corregidas | Abiertas | Bloqueantes abiertas |
+| --- | ---: | ---: | ---: |
+| AudioShare | 10 | 45 | 0 |
+| CampusMarket | 0 | 25 | 0 |
+| Clubes UTB | 23 | 44 | 0 |
+| DinamikUTB | 112 | 22 | 0 |
+| Drift | 34 | 2 | 0 |
+| ElMapita | 1 | 56 | 0 |
+| EnAgenda | 4 | 54 | 0 |
+| Gimnasio UTB | 35 | 12 | 2 |
+| InvenTrack | 24 | 0 | 0 |
+| La Placita | 1 | 4 | 0 |
+| LostVault | 0 | 11 | 0 |
+| Maps UTB | 3 | 1 | 0 |
+| PideUTB | 17 | 48 | 1 |
+| QuantIA | 23 | 52 | 4 |
+| Recobra | 84 | 118 | 0 |
+| ROUTB | 5 | 36 | 0 |
+| ShareU | 71 | 0 | 0 |
+| TAIA | 94 | 54 | 0 |
+| Tienda Virtual UTB | 16 | 119 | 0 |
+| uniTeam | 74 | 105 | 0 |
+| UTB Tracker | 101 | 0 | 0 |
+| VeriFacts | 3 | 13 | 0 |
+| XALD | 18 | 51 | 0 |
+
 ## Proyecto final S16 · propuesta de calificaciones
 
-**Propuesta por equipo, de 0 a 5 por criterio. No son notas oficiales.** La base es la [revisión de S16](revisiones/2026-2/resumen-s16.md) y las observaciones de sustentación disponibles. Los cambios posteriores de S17 y los resultados actuales de Sonar de la tabla anterior no se trasladan a S16.
+**Propuesta por equipo, de 0 a 5 por criterio. No son notas oficiales.** La base es la [revisión de S16](revisiones/2026-2/resumen-s16.md) y las observaciones de sustentación disponibles. Las dos columnas de [Sonar](#sonar--detalle-del-3-de-diciembre) son componentes aparte y no se incluyen en el total de S16.
 
-| Proyecto | C1 · 25 % | C2 · 20 % | C3 · 20 % | C4 · 15 % | C5 · 20 % | Total provisional / 5 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [AudioShare](revisiones/2026-2/AS_202620_AudioShare/semana-16-final.md) | — | 5 | 3 | 3 | 4 | Pendiente |
-| [CampusMarket](revisiones/2026-2/AS_202620_PROYECTO_CAMPUSMARKET/semana-16-final.md) | 3 | 4 | 3 | 4 | 3 | 3,35 |
-| [Clubes UTB](revisiones/2026-2/AS_202620_Clubs_UTB/semana-16-final.md) | — | 4 | 3 | 3 | 3 | Pendiente |
-| [DinamikUTB](revisiones/2026-2/AS_202620_DinamikUTB/semana-16-final.md) | — | 4 | 3 | 3 | 3 | Pendiente |
-| [Drift](revisiones/2026-2/AS_202620_Drift/semana-16-final.md) | 3 | 5 | 4 | 4 | 4 | 3,95 |
-| [ElMapita](revisiones/2026-2/AS_202620_ElMapita/semana-16-final.md) | 3 | 4 | 3 | 3 | 4 | 3,40 |
-| [EnAgenda](revisiones/2026-2/AS_202620_EnAgenda/semana-16-final.md) | — | 3 | 3 | 3 | 3 | Pendiente |
-| [Gimnasio UTB](revisiones/2026-2/AS_202620_GimnasioUTB/semana-16-final.md) | — | 4 | 3 | 4 | 4 | Pendiente |
-| [InvenTrack](revisiones/2026-2/AS_202620_InvenTrack/semana-16-final.md) | — | 5 | 5 | 4 | 3 | Pendiente |
-| [La Placita](revisiones/2026-2/AS_202620_LaPlacita/semana-16-final.md) | 3 | 4 | 4 | 3 | — | Pendiente |
-| [LostVault](revisiones/2026-2/AS_202620_LostVault/semana-16-final.md) | 3 | 4 | 3 | 3 | 3 | 3,20 |
-| [Maps UTB](revisiones/2026-2/AS_202620_mapsutb/semana-16-final.md) | — | 5 | 4 | 3 | 4 | Pendiente |
-| [PideUTB](revisiones/2026-2/AS_202620_PideUtb/semana-16-final.md) | 3 | 5 | 4 | 4 | 4 | 3,95 |
-| [QuantIA](revisiones/2026-2/AS_202620_Sistema-de-calificacion-automatica/semana-16-final.md) | — | 4 | 4 | 3 | 3 | Pendiente |
-| [Recobra](revisiones/2026-2/AS_202620_Recobra/semana-16-final.md) | 3 | 4 | 4 | 3 | 3 | 3,40 |
-| [ROUTB](revisiones/2026-2/AS_202620_ROUTB/semana-16-final.md) | — | 4 | 4 | 3 | 4 | Pendiente |
-| [ShareU](revisiones/2026-2/AS_202620_ShareU/semana-16-final.md) | — | 4 | 4 | 3 | 3 | Pendiente |
-| [TAIA](revisiones/2026-2/AS_202620_TAIA_-Task-Artificial-Intelligence-Assistant/semana-16-final.md) | 3 | 4 | 3 | 3 | 4 | 3,40 |
-| [Tienda Virtual UTB](revisiones/2026-2/AS_202620_TIENDA-VIRTUAL-UTB/semana-16-final.md) | — | 4 | 3 | 4 | 4 | Pendiente |
-| [uniTeam](revisiones/2026-2/AS_202620_uniTeam/semana-16-final.md) | — | 4 | 4 | 3 | 4 | Pendiente |
-| [UTB Tracker](revisiones/2026-2/AS_202620_UTB_TRACKER/semana-16-final.md) | — | 4 | 3 | 3 | 4 | Pendiente |
-| [VeriFacts](revisiones/2026-2/AS_202620_Verifacts/semana-16-final.md) | — | 4 | 3 | 3 | 4 | Pendiente |
-| [XALD](revisiones/2026-2/AS_202620_XALD/semana-16-final.md) | — | 4 | 4 | 3 | 4 | Pendiente |
+| Proyecto | C1 · 25 % | C2 · 20 % | C3 · 20 % | C4 · 15 % | C5 · 20 % | Total provisional / 5 | Sonar · Gate / 5 | Sonar · Corrección / 5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [AudioShare](revisiones/2026-2/AS_202620_AudioShare/semana-16-final.md) | — | 5 | 3 | 3 | 4 | Pendiente | 0 | 0,91 |
+| [CampusMarket](revisiones/2026-2/AS_202620_PROYECTO_CAMPUSMARKET/semana-16-final.md) | 3 | 4 | 3 | 4 | 3 | 3,35 | 5 | 0,00 |
+| [Clubes UTB](revisiones/2026-2/AS_202620_Clubs_UTB/semana-16-final.md) | — | 4 | 3 | 3 | 3 | Pendiente | 5 | 1,72 |
+| [DinamikUTB](revisiones/2026-2/AS_202620_DinamikUTB/semana-16-final.md) | — | 4 | 3 | 3 | 3 | Pendiente | 5 | 4,18 |
+| [Drift](revisiones/2026-2/AS_202620_Drift/semana-16-final.md) | 3 | 5 | 4 | 4 | 4 | 3,95 | 5 | 4,72 |
+| [ElMapita](revisiones/2026-2/AS_202620_ElMapita/semana-16-final.md) | 3 | 4 | 3 | 3 | 4 | 3,40 | 0 | 0,09 |
+| [EnAgenda](revisiones/2026-2/AS_202620_EnAgenda/semana-16-final.md) | — | 3 | 3 | 3 | 3 | Pendiente | 0 | 0,34 |
+| [Gimnasio UTB](revisiones/2026-2/AS_202620_GimnasioUTB/semana-16-final.md) | — | 4 | 3 | 4 | 4 | Pendiente | 0 | 3,57 |
+| [InvenTrack](revisiones/2026-2/AS_202620_InvenTrack/semana-16-final.md) | — | 5 | 5 | 4 | 3 | Pendiente | 5 | 5,00 |
+| [La Placita](revisiones/2026-2/AS_202620_LaPlacita/semana-16-final.md) | 3 | 4 | 4 | 3 | — | Pendiente | 5 | 1,00 |
+| [LostVault](revisiones/2026-2/AS_202620_LostVault/semana-16-final.md) | 3 | 4 | 3 | 3 | 3 | 3,20 | 5 | 0,00 |
+| [Maps UTB](revisiones/2026-2/AS_202620_mapsutb/semana-16-final.md) | — | 5 | 4 | 3 | 4 | Pendiente | 5 | 3,75 |
+| [PideUTB](revisiones/2026-2/AS_202620_PideUtb/semana-16-final.md) | 3 | 5 | 4 | 4 | 4 | 3,95 | 5 | 1,29 |
+| [QuantIA](revisiones/2026-2/AS_202620_Sistema-de-calificacion-automatica/semana-16-final.md) | — | 4 | 4 | 3 | 3 | Pendiente | 0 | 1,46 |
+| [Recobra](revisiones/2026-2/AS_202620_Recobra/semana-16-final.md) | 3 | 4 | 4 | 3 | 3 | 3,40 | 5 | 2,08 |
+| [ROUTB](revisiones/2026-2/AS_202620_ROUTB/semana-16-final.md) | — | 4 | 4 | 3 | 4 | Pendiente | 5 | 0,61 |
+| [ShareU](revisiones/2026-2/AS_202620_ShareU/semana-16-final.md) | — | 4 | 4 | 3 | 3 | Pendiente | 5 | 5,00 |
+| [TAIA](revisiones/2026-2/AS_202620_TAIA_-Task-Artificial-Intelligence-Assistant/semana-16-final.md) | 3 | 4 | 3 | 3 | 4 | 3,40 | 5 | 3,18 |
+| [Tienda Virtual UTB](revisiones/2026-2/AS_202620_TIENDA-VIRTUAL-UTB/semana-16-final.md) | — | 4 | 3 | 4 | 4 | Pendiente | 5 | 0,59 |
+| [uniTeam](revisiones/2026-2/AS_202620_uniTeam/semana-16-final.md) | — | 4 | 4 | 3 | 4 | Pendiente | 5 | 2,07 |
+| [UTB Tracker](revisiones/2026-2/AS_202620_UTB_TRACKER/semana-16-final.md) | — | 4 | 3 | 3 | 4 | Pendiente | 5 | 5,00 |
+| [VeriFacts](revisiones/2026-2/AS_202620_Verifacts/semana-16-final.md) | — | 4 | 3 | 3 | 4 | Pendiente | 5 | 0,94 |
+| [XALD](revisiones/2026-2/AS_202620_XALD/semana-16-final.md) | — | 4 | 4 | 3 | 4 | Pendiente | 5 | 1,30 |
 
 - **C1:** funcionamiento y respuesta al desafío. **C2:** decisiones y evolución. **C3:** calidad, resiliencia y seguridad. **C4:** coherencia entre arquitectura y código y trazabilidad. **C5:** demostración, sustentación y colaboración. Véase la [rúbrica de S16](fichas/semana-16-final.md).
 - **—** indica evidencia insuficiente para proponer un nivel; no cuenta como cero. En C1, el 3 reconoce evidencia parcial de funcionamiento y no confirma el desafío oficial asignado. C5 queda sujeto a validación docente.
-- El total es la suma ponderada de los cinco criterios y solo se muestra si todos tienen una propuesta numérica. No se incluye un bono de Sonar sin verificar los hallazgos graves abiertos. Esta tabla no cambia calificaciones en SAVIO.
+- El total es la suma ponderada de los cinco criterios y solo se muestra si todos tienen una propuesta numérica. La tabla no cambia calificaciones en SAVIO.
 
 Este es el material con el que se revisan los repositorios de los equipos, entrega por entrega.
 Está a la vista a propósito: si vas a ser evaluado con una lista de comprobaciones, lo justo es que
